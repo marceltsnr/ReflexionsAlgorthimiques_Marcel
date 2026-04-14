@@ -1,0 +1,14 @@
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\bin\Debug\net8.0\exTableaux.exe
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\bin\Debug\net8.0\exTableaux.deps.json
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\bin\Debug\net8.0\exTableaux.runtimeconfig.json
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\bin\Debug\net8.0\exTableaux.dll
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\bin\Debug\net8.0\exTableaux.pdb
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\exTableaux.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\exTableaux.AssemblyInfoInputs.cache
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\exTableaux.AssemblyInfo.cs
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\exTableaux.csproj.CoreCompileInputs.cache
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\exTableaux.dll
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\refint\exTableaux.dll
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\exTableaux.pdb
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\exTableaux.genruntimeconfig.cache
+C:\Users\Marce\OneDrive\Desktop\Ecole\5TTI (2025-2026)\info\UAA11\ReflexionsAlgorthimiques\exTableaux\obj\Debug\net8.0\ref\exTableaux.dll
